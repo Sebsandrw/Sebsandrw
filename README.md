@@ -1,5 +1,5 @@
 
-# Hi, I'm Sebastián Escobar 👋
+# Hi, I'm Sebastián Escobar 🧑‍💻
 
 **Data Science & Artificial Intelligence Student at ESPOL**
 
